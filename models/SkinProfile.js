@@ -9,7 +9,7 @@ const skinProfileSchema = new mongoose.Schema(
     },
     skinCondition: {
       type: String,
-      enum: ['Acne', 'Normal'],
+      enum: ['Acne', 'Normal', 'Uncertain'],
       required: true,
     },
     confidence: {
